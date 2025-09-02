@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KUROMI</title>
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: rgba(255, 255, 255, 0.133);
+    }
+    .panel {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 90vh;
+      background: linear-gradient(90deg, #1a1a1a 50%, #ff54b5 50%);
+      position: relative;
+    }
+    h1 {
+      font-size: 60px;
+      font-style: italic;
+      color: #ff87cf;
+      margin: 0 0 20px;
+    }
+    .side {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #ff87cf;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    .left { left: 20px; }
+    .right { right: 20px; }
+    .footer {
+      position: absolute;
+      bottom: 10px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      color: #caa0ba;
+      padding: 0 20px;
+    }
+    .kuromi {
+      width: 200px;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <img src="https://wp.logos-download.com/wp-content/uploads/2024/03/Kuromi_by_Sanrio_Logo.png?dl" alt="Kuromi logo" height="30">
+    <a href="https://www.sanrio.com/collections/kuromi?srsltid=AfmBOopWnKL3PzPTApvNTcoMccUwujOh8SQoovDfElwSMRNIvZRd-3A5" target="_blank">Sobre</a>
+  </div>
+  <div class="panel">
+    <h1>KUROMI</h1>
+    <img class="kuromi" src="./img/kuromi-sitting-on-the-floor-1-Photoroom (1).png" alt="Kuromi">
+    <a href="#" class="side left">Prev</a>
+    <a href="#" class="side right">Next</a>
+    <div class="footer">
+      <span>© 2025 SANRIO CO., LTD.</span>
+      <span>All Rights Reserved.</span>
+    </div>
+  </div>
+</body>
+</html>
